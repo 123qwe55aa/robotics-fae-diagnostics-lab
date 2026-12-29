@@ -1,0 +1,12 @@
+# ROS2 colcon build outputs
+build/
+install/
+log/
+bags/
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.pid
